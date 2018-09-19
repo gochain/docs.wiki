@@ -1,4 +1,3 @@
-# Running an Authorized Signer Node
 
 This directory contains instructions for configuring and running an authorized signer node on either the GoChain `testnet` or `mainnet`.
 
