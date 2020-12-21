@@ -59,6 +59,3 @@
 ###### - Woohoo! Your wallet is now open! Note your Trezor GoChain public address in the purple box
 
 ![](https://storage.crisp.chat/users/helpdesk/website/85ac504f89128000/openwalletpng_1yr3b68.png)
-
-
-### Still need help? Email support@gochain.io to contact our support team!
