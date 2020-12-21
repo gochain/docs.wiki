@@ -8,3 +8,8 @@ Here's a list of common articles on the wiki:
 * [Wallets](wallets)
 * [Faucet](faucet)
 * [FAQ](faq)
+
+## The Network
+
+* [Authoritative Nodes](authoritative-nodes)
+
