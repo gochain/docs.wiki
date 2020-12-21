@@ -6,8 +6,13 @@ Here's a list of common articles on the wiki:
 * [How to buy GO Tokens](how-to-buy-go)
 * [Proof of Reputation](proof-of-reputation)
 * [Wallets](wallets)
-* [Faucet](faucet)
+* [Jobs](jobs)
 * [FAQ](faq)
+
+## Developers
+
+* [Getting Started](getting-started)
+* [Faucet](faucet)
 
 ## The Network
 
