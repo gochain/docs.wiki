@@ -82,3 +82,6 @@ _https://www.cloudcarib.com/_
 **Node Location:** Nassau, Bahamas
 **Signing Since:** 2018-07-11 ([Block #980,094](https://explorer.gochain.io/block/980094)) - [Announcement](https://medium.com/gochain/cloud-carib-joins-the-gochain-network-as-a-signing-node-fdcafcd73492)
 [0xe1200caf0d92018fe111943faf91a0c5f6db34d1](https://explorer.gochain.io/addr/0xe1200caf0d92018fe111943faf91a0c5f6db34d1)
+
+[More information](https://github.com/gochain/docs/blob/master/public-network/signers/mainnet-signers.md)
+ 
