@@ -6,6 +6,7 @@ Here's a list of common articles on the wiki:
 * [How to buy GO Tokens](how-to-buy-go)
 * [Proof of Reputation](proof-of-reputation)
 * [Wallets](wallets)
+* [Community](community)
 * [Jobs](jobs)
 * [FAQ](faq)
 
