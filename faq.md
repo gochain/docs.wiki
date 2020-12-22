@@ -13,3 +13,5 @@ We believe Ethereum, the JSON-RPC API and the ecosystem built around "web3" is t
 ## How can I become an authoritative node?
 
 Please apply here to be considered for running a node: [Apply Here](https://github.com/gochain-io/docs/tree/master/public-network/signers).
+
+Still have questions?  [Ask here](https://github.com/gochain/docs/discussions)
