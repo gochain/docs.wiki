@@ -19,3 +19,4 @@ Here's a list of common articles on the wiki:
 
 * [Authoritative Nodes](authoritative-nodes)
 
+Still have questions? [Ask here](https://github.com/gochain/docs/discussions)
