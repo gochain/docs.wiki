@@ -1,6 +1,7 @@
 GoChain tokens, **GO**,  can be purchased on the following exchanges:
 
 * [Binance](https://binance.com)
+* [GoSwap](https://goswap.exchange) - Decentralized Exchange - DeFi
 * [Beaxy (US supported)](https://www.beaxy.com/)
 * [KuCoin (US supported)](https://kucoin.com)
 * [Bittrex](https://bittrex.com)
