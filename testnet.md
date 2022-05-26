@@ -1,5 +1,8 @@
 You can use the GoChain testnet to develop and test your smart contracts before deploying to mainnet.
 
+## Get some free testnet GO
+
+Go to https://faucet.gochain.io to get some testnet GO. 
 
 ## Details
 
