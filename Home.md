@@ -13,8 +13,6 @@ Here's a list of common articles on the wiki:
 ## Developers
 
 * [Getting Started](getting-started)
-* [Testnet](testnet)
-* [Faucet](faucet)
 
 ## The Network
 
